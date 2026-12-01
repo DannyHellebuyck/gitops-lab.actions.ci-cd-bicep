@@ -11,7 +11,7 @@ on:
 
 env:
   AZURE_RG: RG3
-  AZURE_SUBSCRIPTION: <<Subscription ID>>
+  AZURE_SUBSCRIPTION: 1d54cf39-d311-476e-9c77-2c15cce2d807
   AZURE-LOCATION: SwedenCentral
 
 jobs:
