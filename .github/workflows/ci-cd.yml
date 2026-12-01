@@ -15,8 +15,7 @@ env:
   AZURE-LOCATION: SwedenCentral
 
 jobs:
-  build:
-  build-Job:
+    build-Job:
     runs-on: ubuntu-latest
     env:
       configuration: release
